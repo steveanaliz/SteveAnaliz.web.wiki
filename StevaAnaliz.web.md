@@ -1,4 +1,4 @@
-WelSteveAnaliz.web Wiki'sine Hoş Geldin!
+### * ![SteveAnaliz Web, finansal piyasalarda bilgiye dayalı karar süreçlerini güçlendirmek amacıyla yapay zeka destekli analizler ve kullanıcı dostu görselleştirmeler sunar.](https://sl.bing.net/hII8nCe6JQy)SteveAnaliz.web Wiki'sine Hoş Geldin!
 Bu wiki, SteveAnaliz.web projesiyle ilgili tüm dokümantasyonu bir araya getirir. Amacımız, finansal piyasalarda veri temelli karar alma süreçlerini herkes için erişilebilir hale getirmektir.
 
 📌 Genel Bakış
